@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_011_Product_Page_Dropdown_FIlter</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b4c7ea0c-ddc4-471f-9261-4d9f1d41f511</testCaseGuid>
+</TestCaseEntity>
