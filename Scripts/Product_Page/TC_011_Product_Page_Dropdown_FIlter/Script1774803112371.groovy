@@ -21,11 +21,11 @@ WebUI.callTestCase(findTestCase('Auth/Login/TC_Login_Valid'), [:], FailureHandli
 
 WebUI.click(findTestObject('Product_Page/dropdown_filter_products'))
 
-WebUI.delay(1)
-
 WebUI.waitForElementClickable(findTestObject('Product_Page/dropdown_filter_products'), 5)
 
-WebUI.selectOptionByIndex(findTestObject('Product_Page/dropdown_filter_products'), 0)
+WebUI.selectOptionByIndex(findTestObject('Product_Page/dropdown_filter_products'), 1)
+
+WebUI.delay(3)
 
 WebUI.closeBrowser()
 

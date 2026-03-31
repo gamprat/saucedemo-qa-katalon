@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_013_Product_Page_Sidebar_Close</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>21d0ee5c-eff6-4a42-a68a-dede6684adff</testCaseGuid>
+</TestCaseEntity>

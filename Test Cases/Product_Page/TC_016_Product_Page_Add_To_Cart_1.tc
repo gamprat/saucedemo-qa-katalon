@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_016_Product_Page_Add_To_Cart_1</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b0dafe59-418b-4c96-bf41-37935d1dd80f</testCaseGuid>
+</TestCaseEntity>
